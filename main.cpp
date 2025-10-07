@@ -3,7 +3,9 @@
     #include <iostream>
     #include <cmath>
     #include <filesystem>
-    const float PI = 3.14159265351;
+    const float PI = 3.141592;
+
+    // Testing
 
     class MusicAndVideoPlayer {
     public:
